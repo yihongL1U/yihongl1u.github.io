@@ -1,0 +1,99 @@
+{
+  "checked": "2026-11-11",
+  "source": "ACL Anthology proceedings, 2026",
+  "formatting": "Original keys and author order retained. Abstract omitted. Site fields added for venue badges, featured papers, contribution notes and code links from the papers.",
+  "papers": [
+    {
+      "key": "liu-etal-2026-evaluating-contextually",
+      "title": "Evaluating Contextually Mediated Factual Recall in Multilingual Large Language Models",
+      "track": "Proceedings of the 15th International Joint Conference on Natural Language Processing and the 5th Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics (Volume 2: Short Papers)",
+      "role": "first",
+      "record": "https://aclanthology.org/2026.aacl-short.7/",
+      "export_control": "Cite / BibTeX (#citeBibtexContent)",
+      "raw": "2026.aacl-short.7.bib",
+      "role_evidence": "https://aclanthology.org/2026.aacl-short.7.pdf#page=1",
+      "identity": "verified",
+      "export_status": "retrieved",
+      "metadata": "consistent"
+    },
+    {
+      "key": "zhang-etal-2026-beyond-input",
+      "title": "Beyond Input Understanding: Diagnosing Multilingual Mathematical Reasoning with Directed Acyclic Trace Graphs",
+      "track": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
+      "role": "last and corresponding",
+      "record": "https://aclanthology.org/2026.emnlp-main.463/",
+      "export_control": "Cite / BibTeX (#citeBibtexContent)",
+      "raw": "2026.emnlp-main.463.bib",
+      "role_evidence": "https://aclanthology.org/2026.emnlp-main.463.pdf#page=1",
+      "identity": "verified",
+      "export_status": "retrieved",
+      "metadata": "consistent",
+      "correction": "Zhoujun Li in the HTML and export corrected to Zhuojun Li per the proceedings PDF (p. 1) and https://arxiv.org/abs/2605.27715."
+    },
+    {
+      "key": "lu-etal-2026-relational",
+      "title": "Relational Linearity is a Predictor of Hallucinations",
+      "track": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
+      "role": "second",
+      "record": "https://aclanthology.org/2026.emnlp-main.405/",
+      "export_control": "Cite / BibTeX (#citeBibtexContent)",
+      "raw": "2026.emnlp-main.405.bib",
+      "role_evidence": "https://aclanthology.org/2026.emnlp-main.405.pdf#page=1",
+      "identity": "verified",
+      "export_status": "retrieved",
+      "metadata": "consistent"
+    },
+    {
+      "key": "pei-etal-2026-reasoning",
+      "title": "Reasoning over Grammar: Can Synthetic Linguistic Reasoning Traces Enhance Low-Resource Machine Translation?",
+      "track": "Findings of the Association for Computational Linguistics: EMNLP 2026",
+      "role": "second",
+      "record": "https://aclanthology.org/2026.findings-emnlp.281/",
+      "export_control": "Cite / BibTeX (#citeBibtexContent)",
+      "raw": "2026.findings-emnlp.281.bib",
+      "role_evidence": "https://aclanthology.org/2026.findings-emnlp.281.pdf#page=1",
+      "identity": "verified",
+      "export_status": "retrieved",
+      "metadata": "consistent"
+    },
+    {
+      "key": "zhao-etal-2026-evaluating",
+      "title": "Evaluating Robustness of Large Language Models Against Multilingual Typographical Errors",
+      "track": "Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
+      "role": "co-first and corresponding",
+      "record": "https://aclanthology.org/2026.acl-long.729/",
+      "export_control": "Cite / BibTeX (#citeBibtexContent)",
+      "raw": "2026.acl-long.729.bib",
+      "role_evidence": "https://aclanthology.org/2026.acl-long.729.pdf#page=1",
+      "identity": "verified",
+      "export_status": "retrieved",
+      "metadata": "consistent"
+    },
+    {
+      "key": "liu-etal-2026-large",
+      "title": "Large Reasoning Models Are (Not Yet) Multilingual Latent Reasoners",
+      "track": "Findings of the Association for Computational Linguistics: ACL 2026",
+      "role": "co-first",
+      "record": "https://aclanthology.org/2026.findings-acl.1121/",
+      "export_control": "Cite / BibTeX (#citeBibtexContent)",
+      "raw": "2026.findings-acl.1121.bib",
+      "role_evidence": "https://aclanthology.org/2026.findings-acl.1121.pdf#page=1",
+      "identity": "verified",
+      "export_status": "retrieved",
+      "metadata": "consistent"
+    },
+    {
+      "key": "zhao-etal-2026-comprehensive",
+      "title": "A Comprehensive Evaluation of Multilingual Chain-of-Thought Reasoning: Performance, Consistency, and Faithfulness Across Languages",
+      "track": "Findings of the Association for Computational Linguistics: EACL 2026",
+      "role": "co-first",
+      "record": "https://aclanthology.org/2026.findings-eacl.276/",
+      "export_control": "Cite / BibTeX (#citeBibtexContent)",
+      "raw": "2026.findings-eacl.276.bib",
+      "role_evidence": "https://aclanthology.org/2026.findings-eacl.276.pdf#page=1",
+      "identity": "verified",
+      "export_status": "retrieved",
+      "metadata": "consistent"
+    }
+  ]
+}
